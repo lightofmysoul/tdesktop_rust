@@ -1,0 +1,3 @@
+# tmath's TeX fonts, which Telegram Desktop compiles into its binary through tmath_fonts.qrc.
+libtdesktop-rust-dev: duplicate-font-file also in (fonts-lyx) [usr/include/tmath/fonts/*]
+libtdesktop-rust-dev: truetype-font-prohibits-installable-embedding (edit only) [usr/include/tmath/fonts/maths/special.ttf]

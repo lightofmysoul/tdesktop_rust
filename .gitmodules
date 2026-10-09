@@ -1,0 +1,19 @@
+[submodule "tlottie"]
+	path = tlottie
+	url = https://github.com/dkaraush/tlottie.git
+[submodule "wallet-engine"]
+	path = wallet-engine
+	url = https://github.com/i582/wallet-engine.git
+[submodule "tinyasr"]
+	path = tinyasr
+	url = https://github.com/dkaraush/tinyasr.git
+	shallow = true
+[submodule "tinylid"]
+	path = tinylid
+	url = https://github.com/dkaraush/tinylid.git
+[submodule "tmath"]
+	path = tmath
+	url = https://github.com/desktop-app/tmath.git
+[submodule "tmarkdown"]
+	path = tmarkdown
+	url = https://github.com/desktop-app/tmarkdown.git

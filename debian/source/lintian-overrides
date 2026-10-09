@@ -1,0 +1,5 @@
+# Cargo's pristine manifests, listed in each crate's .cargo-checksum.json.
+tdesktop-rust source: source-contains-patch-failure-file [vendor/*/Cargo.toml.orig]
+
+# CC BY-SA 4.0 lets a URI stand in for its text, section 3(a)(1)(C).
+tdesktop-rust source: incomplete-creative-commons-license cc-by-sa-4.0 [debian/copyright:*]
